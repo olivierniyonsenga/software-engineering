@@ -16,3 +16,10 @@ I am learning professional software development.
 -Become proficient in backend development.
 -Master FastAPI.
 -Build real-world applications.
+## Current Learning
+
+I have successfully installed and configured Git.
+
+I have created my first Git repository.
+
+I am learning how to track changes.
