@@ -30,3 +30,14 @@ I created my first Git branch.
 
 I am learning how branches help developers work independently.
 
+## Github collaboration Skills
+
+I have learned:
+-Creating Git repositories.
+-Creating and managing branches.
+-merging branches.
+-pushing projects to github.
+-pulling changes from github.
+-cloning existing repositories.
+-working with remote repositories.
+-creating pull requests.
